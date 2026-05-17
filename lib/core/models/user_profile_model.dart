@@ -1,7 +1,7 @@
 class UserProfile {
   const UserProfile({
     this.name = 'Your Name',
-    this.planName = 'Chief Pro',
+    this.planName = 'Prio Pro',
     this.isPro = true,
   });
 
@@ -42,7 +42,7 @@ class UserProfile {
 
   factory UserProfile.fromJson(Map<String, dynamic> json) => UserProfile(
         name: json['name'] as String? ?? 'Your Name',
-        planName: json['planName'] as String? ?? 'Chief Pro',
+        planName: json['planName'] as String? ?? 'Prio Pro',
         isPro: json['isPro'] as bool? ?? true,
       );
 }

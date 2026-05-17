@@ -4,8 +4,8 @@ import 'package:sizer/sizer.dart';
 import 'core/navigation/app_router.dart';
 import 'core/theme/app_theme.dart';
 
-class ChiefApp extends ConsumerWidget {
-  const ChiefApp({super.key});
+class PrioApp extends ConsumerWidget {
+  const PrioApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -14,7 +14,7 @@ class ChiefApp extends ConsumerWidget {
     return Sizer(
       builder: (context, orientation, screenType) {
         return MaterialApp.router(
-          title: 'Chief',
+          title: 'Prio',
           debugShowCheckedModeBanner: false,
           theme: AppTheme.dark,
           routerConfig: router,

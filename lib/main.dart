@@ -13,7 +13,7 @@ Future<void> main() async {
   runApp(
     ProviderScope(
       observers: kDebugMode ? [_AppProviderObserver()] : [],
-      child: const ChiefApp(),
+      child: const PrioApp(),
     ),
   );
 }

@@ -489,8 +489,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                     width: double.infinity,
                     child: Text(
                       _version.isEmpty
-                          ? 'Chief · Beta'
-                          : 'Chief · v$_version · Beta',
+                          ? 'Prio · Beta'
+                          : 'Prio · v$_version · Beta',
                       textAlign: TextAlign.center,
                       style: AppTextStyles.bodySmall.copyWith(
                         color: AppColors.textMuted,

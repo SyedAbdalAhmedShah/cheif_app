@@ -62,7 +62,7 @@ class NotificationService {
     await _plugin.zonedSchedule(
       0,
       'Good morning. Your plan is ready.',
-      'Chief has generated your 5 priorities for today.',
+      'Prio has generated your 5 priorities for today.',
       scheduled,
       details,
       androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,

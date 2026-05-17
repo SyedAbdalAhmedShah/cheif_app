@@ -41,7 +41,7 @@ class OnboardingScreen extends StatelessWidget {
               SizedBox(height: 1.h),
               // Large heading
               Text(
-                'Chief.\nYour AI\nplanner.',
+                'Prio.\nYour AI\nplanner.',
                 style: AppTextStyles.heading1,
               ),
               SizedBox(height: 2.h),

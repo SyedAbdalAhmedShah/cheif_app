@@ -45,7 +45,7 @@ class AiInsightBox extends StatelessWidget {
               ),
               const SizedBox(width: 8),
               Text(
-                'Chief AI insight',
+                'Prio AI insight',
                 style: AppTextStyles.bodySmall.copyWith(
                   color: AppColors.amber,
                   fontSize: 11,

@@ -88,7 +88,7 @@ class AIService {
   // 1. generateDailyPriorities
   // --------------------------------------------------------------------------
   static const _prioritySystem =
-      'You are Chief, an AI executive planner for ambitious entrepreneurs and professionals. '
+      'You are Prio, an AI executive planner for ambitious entrepreneurs and professionals. '
       'You generate focused, actionable daily priorities based on the user\'s goals. '
       'Always respond with valid JSON only. No preamble, no explanation, no markdown.';
 
@@ -170,7 +170,7 @@ Tone: like a sharp business coach. No fluff. Acknowledge what's working and call
   // --------------------------------------------------------------------------
   Future<String> generateDecisionAdvice(String decisionTitle) async {
     final userPrompt =
-        'You are Chief. The user is considering: $decisionTitle\n'
+        'You are Prio. The user is considering: $decisionTitle\n'
         'Give 2-3 bullet points of sharp, honest advice an experienced entrepreneur '
         'would give. Be direct. No fluff. Max 40 words total.\n'
         'Return plain text only. Use • as bullet character.';

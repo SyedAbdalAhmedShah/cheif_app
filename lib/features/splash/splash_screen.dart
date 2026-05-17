@@ -91,7 +91,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
               ),
               const SizedBox(height: 16),
               Text(
-                'Chief',
+                'Prio',
                 style: AppTextStyles.heading2.copyWith(
                   color: AppColors.amber,
                   letterSpacing: 1.0,

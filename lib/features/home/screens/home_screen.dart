@@ -214,7 +214,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen>
                         ),
                         const SizedBox(width: 8),
                         Text(
-                          'Chief is thinking…',
+                          'Prio is thinking…',
                           style: AppTextStyles.bodySmall
                               .copyWith(color: AppColors.amber, fontSize: 12),
                         ),

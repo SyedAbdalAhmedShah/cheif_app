@@ -34,7 +34,7 @@ void showLogDecisionSheet(BuildContext context, WidgetRef ref) {
           Navigator.of(ctx).pop();
           ScaffoldMessenger.of(context).showSnackBar(
             const SnackBar(
-              content: Text('Decision logged. Chief will help you track the outcome.'),
+              content: Text('Decision logged. Prio will help you track the outcome.'),
               duration: Duration(seconds: 3),
             ),
           );
@@ -190,7 +190,7 @@ class _LogSheetContentState extends ConsumerState<_LogSheetContent> {
                       ),
                       const SizedBox(width: 8),
                       Text(
-                        'Chief is thinking…',
+                        'Prio is thinking…',
                         style: AppTextStyles.bodySmall.copyWith(
                           color: AppColors.amber,
                           fontSize: 12,

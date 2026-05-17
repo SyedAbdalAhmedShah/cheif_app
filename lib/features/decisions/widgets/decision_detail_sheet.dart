@@ -294,7 +294,7 @@ class _DecisionDetailSheetState extends ConsumerState<_DecisionDetailSheet> {
                         ),
                         const SizedBox(width: 8),
                         Text(
-                          'Chief is thinking…',
+                          'Prio is thinking…',
                           style: AppTextStyles.bodySmall.copyWith(
                             color: AppColors.amber,
                             fontSize: 12,
@@ -338,7 +338,7 @@ class _DecisionDetailSheetState extends ConsumerState<_DecisionDetailSheet> {
                     GestureDetector(
                       onTap: _regenerateAdvice,
                       child: Text(
-                        'Get advice from Chief ↗',
+                        'Get advice from Prio ↗',
                         style: AppTextStyles.bodySmall.copyWith(
                           color: AppColors.amber,
                           fontSize: 11,
